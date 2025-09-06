@@ -36,9 +36,9 @@ app.use("/api/tasks", taskRoutes);
 app.use("/api/reports", reportRoutes);
 app.use("/uploads", express.static("uploads"));
 
-// ✅ Root route (to fix Cannot GET / on Render)
+// Root route 
 app.get("/", (req, res) => {
-  res.send("✅ Backend is running on Render");
+  res.send("Backend is running on Render");
 })
 
 // Start Server

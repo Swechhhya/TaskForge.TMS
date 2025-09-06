@@ -1,8 +1,6 @@
 const Task = require("../models/Task");
 
-// =========================
 // Utility Functions
-// =========================
 
 // Calculate task priority dynamically
 const calculatePriority = (task) => {
@@ -39,7 +37,7 @@ const getPrioritizedTasks = (tasks) => {
   return tasks.sort((a, b) => calculatePriority(a) - calculatePriority(b));
 };
 
-// Optional Merge Sort for sorting by any key with custom status order
+// Merge Sort for sorting by any key with custom status order
 const mergeSortTasks = (tasks, key) => {
   if (tasks.length <= 1) return tasks;
 

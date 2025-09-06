@@ -7,7 +7,7 @@ const UserSchema = new mongoose.Schema(
     password: { type: String, required: true },
     profileImageUrl: { 
       type: String, 
-      default: "https://via.placeholder.com/150" // ✅ FIXED: Use a proper default
+      default: "https://via.placeholder.com/150" 
     },
     role: { type: String, enum: ["admin", "user"], default: "user" },
   },
